@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\samuele.romagnoli\\Desktop\\Concurrent_Parallel_Programming\\src\\ConcurrentLab\\ConcurrentLab.Domain\\ConcurrentLab.Domain.csproj": {}
+    "C:\\Users\\lorenzo.poni\\Desktop\\Concurrent_Parallel_Programming-main\\src\\ConcurrentLab\\ConcurrentLab.Domain\\ConcurrentLab.Domain.csproj": {}
   },
   "projects": {
-    "C:\\Users\\samuele.romagnoli\\Desktop\\Concurrent_Parallel_Programming\\src\\ConcurrentLab\\ConcurrentLab.Domain\\ConcurrentLab.Domain.csproj": {
+    "C:\\Users\\lorenzo.poni\\Desktop\\Concurrent_Parallel_Programming-main\\src\\ConcurrentLab\\ConcurrentLab.Domain\\ConcurrentLab.Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\samuele.romagnoli\\Desktop\\Concurrent_Parallel_Programming\\src\\ConcurrentLab\\ConcurrentLab.Domain\\ConcurrentLab.Domain.csproj",
+        "projectUniqueName": "C:\\Users\\lorenzo.poni\\Desktop\\Concurrent_Parallel_Programming-main\\src\\ConcurrentLab\\ConcurrentLab.Domain\\ConcurrentLab.Domain.csproj",
         "projectName": "ConcurrentLab.Domain",
-        "projectPath": "C:\\Users\\samuele.romagnoli\\Desktop\\Concurrent_Parallel_Programming\\src\\ConcurrentLab\\ConcurrentLab.Domain\\ConcurrentLab.Domain.csproj",
-        "packagesPath": "C:\\Users\\samuele.romagnoli\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\samuele.romagnoli\\Desktop\\Concurrent_Parallel_Programming\\src\\ConcurrentLab\\ConcurrentLab.Domain\\obj\\",
+        "projectPath": "C:\\Users\\lorenzo.poni\\Desktop\\Concurrent_Parallel_Programming-main\\src\\ConcurrentLab\\ConcurrentLab.Domain\\ConcurrentLab.Domain.csproj",
+        "packagesPath": "C:\\Users\\lorenzo.poni\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\lorenzo.poni\\Desktop\\Concurrent_Parallel_Programming-main\\src\\ConcurrentLab\\ConcurrentLab.Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\samuele.romagnoli\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\lorenzo.poni\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],

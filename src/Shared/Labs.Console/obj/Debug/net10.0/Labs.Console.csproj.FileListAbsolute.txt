@@ -21,3 +21,4 @@ C:\Users\lorenzo.poni\Desktop\Concurrent_Parallel_Programming-main\src\Shared\La
 C:\Users\lorenzo.poni\Desktop\Concurrent_Parallel_Programming-main\src\Shared\Labs.Console\obj\Debug\net10.0\refint\Labs.Console.dll
 C:\Users\lorenzo.poni\Desktop\Concurrent_Parallel_Programming-main\src\Shared\Labs.Console\obj\Debug\net10.0\Labs.Console.pdb
 C:\Users\lorenzo.poni\Desktop\Concurrent_Parallel_Programming-main\src\Shared\Labs.Console\obj\Debug\net10.0\ref\Labs.Console.dll
+C:\Users\lorenzo.poni\Desktop\Concurrent_Parallel_Programming-main\src\Shared\Labs.Console\obj\Debug\net10.0\Labs.Console.sourcelink.json
